@@ -1,0 +1,1725 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTRATO ROMÁNTICO OFICIAL - JURISDICCIÓN LUNAR &amp; CULIACÁN (Folio: CLN-LUNA-001)</title>
+    <!-- Google Fonts: Cormorant Garamond, Playfair Display, Inter & Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+                        notarial: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Inter"', 'system-ui', 'sans-serif'],
+                        script: ['"Great Vibes"', 'cursive']
+                    },
+                    colors: {
+                        parchment: {
+                            bg: '#FAF6EE',
+                            card: '#FFFDF8',
+                            soft: '#F3ECDC',
+                            border: '#DFC99B',
+                            ink: '#162033',
+                            muted: '#5B6475'
+                        },
+                        lunar: {
+                            bg: '#090E1A',
+                            card: '#111A2E',
+                            soft: '#17233D',
+                            border: '#2D3F66',
+                            ink: '#F5EFE0',
+                            muted: '#9AA8C7'
+                        },
+                        gold: {
+                            light: '#F6E2A8',
+                            DEFAULT: '#C89B3C',
+                            deep: '#9A711D',
+                            glow: 'rgba(200, 155, 60, 0.22)'
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        /* Fondo editorial Pergamino Notarial Lunar y Modo Noche Lunar */
+        body {
+            background-color: #FAF6EE;
+            color: #162033;
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(200, 155, 60, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(200, 155, 60, 0.09) 0%, transparent 45%);
+            transition: background-color 0.35s ease, color 0.35s ease;
+        }
+
+        html.dark body {
+            background-color: #090E1A;
+            color: #F5EFE0;
+            background-image:
+                radial-gradient(circle at 20% 10%, rgba(200, 155, 60, 0.12) 0%, transparent 40%),
+                radial-gradient(circle at 80% 30%, rgba(56, 89, 168, 0.18) 0%, transparent 45%),
+                radial-gradient(1.5px 1.5px at 18% 24%, rgba(255, 244, 214, 0.55) 50%, transparent 100%),
+                radial-gradient(1px 1px at 72% 16%, rgba(255, 244, 214, 0.5) 50%, transparent 100%),
+                radial-gradient(1.5px 1.5px at 86% 62%, rgba(255, 244, 214, 0.4) 50%, transparent 100%),
+                radial-gradient(1px 1px at 32% 78%, rgba(255, 244, 214, 0.45) 50%, transparent 100%);
+        }
+
+        /* Estilo obligatorio e irrevocable para PRECIOSA */
+        .preciosa-highlight {
+            display: inline-block;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #7C5308;
+            background: linear-gradient(120deg, rgba(246, 226, 168, 0.85) 0%, rgba(236, 198, 108, 0.55) 100%);
+            padding: 0.04rem 0.42rem;
+            margin: 0 0.08rem;
+            border-radius: 0.35rem;
+            box-shadow: 0 1px 4px rgba(200, 155, 60, 0.25);
+        }
+
+        .preciosa-highlight u {
+            text-decoration: underline;
+            text-decoration-thickness: 2.5px;
+            text-underline-offset: 3px;
+            text-decoration-color: #B37E18;
+        }
+
+        html.dark .preciosa-highlight {
+            color: #FFE7A3;
+            background: linear-gradient(120deg, rgba(200, 155, 60, 0.35) 0%, rgba(154, 113, 29, 0.45) 100%);
+            box-shadow: 0 1px 8px rgba(200, 155, 60, 0.3);
+        }
+
+        html.dark .preciosa-highlight u {
+            text-decoration-color: #F3C969;
+        }
+
+        /* Marco doble notarial */
+        .notarial-double-frame {
+            position: relative;
+            border: 2px solid #C89B3C;
+        }
+
+        .notarial-double-frame::before {
+            content: "";
+            position: absolute;
+            inset: 6px;
+            border: 1px solid rgba(200, 155, 60, 0.48);
+            border-radius: 0.85rem;
+            pointer-events: none;
+        }
+
+        /* Sello de lacre dorado con luna creciente */
+        .wax-seal {
+            background: radial-gradient(circle at 32% 30%, #F2D283 0%, #C89B3C 52%, #8C6314 100%);
+            box-shadow:
+                0 8px 20px rgba(154, 113, 29, 0.35),
+                inset 0 2px 5px rgba(255, 255, 255, 0.55),
+                inset 0 -3px 6px rgba(85, 57, 6, 0.6);
+        }
+
+        /* Borde troquelado estilo boleto/cupón */
+        .coupon-ticket {
+            position: relative;
+            border: 1.5px dashed #C89B3C;
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+
+        .coupon-ticket:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 26px -8px rgba(200, 155, 60, 0.28);
+        }
+
+        /* Lienzo de firmas */
+        .signature-canvas {
+            touch-action: none;
+            cursor: crosshair;
+            width: 100%;
+            height: 170px;
+            display: block;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold/30">
+
+    <!-- BARRA SUPERIOR FIJA -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-parchment-bg/90 dark:bg-lunar-bg/90 border-b border-parchment-border/80 dark:border-lunar-border/80">
+        <div class="max-w-5xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <!-- Estado de sincronización -->
+            <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-full wax-seal flex items-center justify-center text-parchment-ink font-serif font-bold text-sm shadow-sm" title="Jurisdicción Lunar">
+                    🌙
+                </div>
+                <div>
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                        <span class="font-serif font-bold text-xs sm:text-sm tracking-wide uppercase text-gold-deep dark:text-gold-light">
+                            Folio CLN-LUNA-001
+                        </span>
+                        <span id="syncBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/30">
+                            <span id="syncDot" class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                            <span id="syncText">☁️ Conectando · contrato-lunar</span>
+                        </span>
+                    </div>
+                    <p class="text-[11px] text-parchment-muted dark:text-lunar-muted hidden sm:block">
+                        Jurisdicción Lunar &amp; Culiacán, Sinaloa — Sincronización permanente en tiempo real
+                    </p>
+                </div>
+            </div>
+
+            <!-- Botones de acción superior -->
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <button id="btnThemeToggle" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-semibold border border-parchment-border dark:border-lunar-border bg-parchment-card dark:bg-lunar-card hover:border-gold transition shadow-sm" title="Cambiar entre Pergamino y Modo Noche Lunar">
+                    <span id="themeIcon">🌙</span>
+                    <span id="themeLabel" class="hidden md:inline">Modo Noche Lunar</span>
+                </button>
+
+                <button id="btnFirebaseSetup" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-semibold border border-parchment-border dark:border-lunar-border bg-parchment-card dark:bg-lunar-card hover:border-gold transition shadow-sm" title="Estado de conexión Firebase contrato-lunar">
+                    <span>☁️</span>
+                    <span class="hidden lg:inline">contrato-lunar</span>
+                </button>
+
+                <button id="btnShareWhatsAppTop" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-gradient-to-r from-gold-deep via-gold to-gold-deep text-white shadow-md hover:brightness-110 transition">
+                    <span>💬</span>
+                    <span>Compartir Contrato</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="max-w-4xl mx-auto px-3 sm:px-6 py-6 sm:py-10 space-y-8 sm:space-y-10">
+
+        <!-- 1. ENCABEZADO NOTARIAL OFICIAL -->
+        <section class="notarial-double-frame rounded-2xl bg-parchment-card dark:bg-lunar-card p-5 sm:p-10 shadow-xl">
+            <div class="flex flex-col items-center text-center space-y-4">
+                <!-- Sello Lunar Oficial SVG -->
+                <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full wax-seal flex items-center justify-center p-2">
+                    <svg class="w-12 h-12 sm:w-14 sm:h-14 text-parchment-ink" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Sello Lunar Oficial">
+                        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 3"/>
+                        <path d="M38.5 16.5C30.2 18.1 24.5 25.4 25.2 33.9C25.9 42.4 33.2 48.7 41.7 48.1C38.2 50.8 33.7 52.1 28.9 51.4C18.9 50 12 40.7 13.4 30.7C14.8 20.7 24.1 13.8 34.1 15.2C35.6 15.4 37.1 15.9 38.5 16.5Z" fill="currentColor"/>
+                        <path d="M44 23L45.3 26.2L48.8 26.5L46.1 28.7L46.9 32.1L44 30.3L41.1 32.1L41.9 28.7L39.2 26.5L42.7 26.2L44 23Z" fill="currentColor"/>
+                    </svg>
+                </div>
+
+                <div class="space-y-1">
+                    <p class="text-[11px] sm:text-xs uppercase tracking-[0.26em] font-semibold text-gold-deep dark:text-gold-light">
+                        Contrato Romántico Oficial • Jurisdicción Lunar &amp; Culiacán
+                    </p>
+                    <p class="text-xs font-mono text-parchment-muted dark:text-lunar-muted">
+                        FOLIO OFICIAL: <strong class="text-parchment-ink dark:text-lunar-ink">CLN-LUNA-001</strong>
+                    </p>
+                </div>
+
+                <h1 class="font-serif text-2xl sm:text-4xl md:text-[2.55rem] font-bold leading-tight tracking-tight text-parchment-ink dark:text-lunar-ink max-w-2xl">
+                    Contrato Romántico Oficial de Condiciones Iniciales
+                </h1>
+
+                <div class="w-36 h-0.5 bg-gradient-to-r from-transparent via-gold to-transparent"></div>
+
+                <!-- Comparecientes oficiales -->
+                <p id="headerPartiesText" class="font-notarial text-lg sm:text-xl leading-relaxed max-w-2xl text-parchment-ink/90 dark:text-lunar-ink/90">
+                    Instrumento solemne, vinculante y cómplice que celebran, por una parte y con jerarquía astral suprema,
+                    <strong class="font-bold">Nancy Morales Vega</strong> (en lo sucesivo referida única e irrevocablemente en todo este contrato como PRECIOSA), y por la otra parte <strong class="font-bold">Sergio Antonio Urieta Caro</strong> (en lo sucesivo denominado <span class="italic font-semibold">"EL OBLIGADO"</span>), en la ciudad de Culiacán, Sinaloa.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. FRASE ESPECIAL 1: EPÍGRAFE ASTRAL (FUERA DE LAS CLÁUSULAS) -->
+        <section aria-label="Epígrafe Astral" class="relative rounded-2xl bg-gradient-to-r from-parchment-soft via-parchment-card to-parchment-soft dark:from-lunar-soft dark:via-lunar-card dark:to-lunar-soft border border-gold/50 p-6 sm:p-8 text-center shadow-md overflow-hidden">
+            <div class="text-gold text-xl mb-2">✦ 🌙 ✦</div>
+            <blockquote class="font-serif italic text-lg sm:text-2xl text-parchment-ink dark:text-lunar-ink max-w-2xl mx-auto leading-relaxed">
+                “Las coincidencias no existen; las personas correctas se encuentran en el momento exacto por una razón.”
+            </blockquote>
+            <div class="mt-3 text-[11px] uppercase tracking-[0.25em] text-gold-deep dark:text-gold-light font-semibold">
+                Epígrafe Astral de Coincidencia
+            </div>
+        </section>
+
+        <!-- 3. ANTECEDENTE / EL ORIGEN LUNAR -->
+        <section class="rounded-2xl bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border p-6 sm:p-8 shadow-md space-y-4">
+            <div class="flex items-center justify-between flex-wrap gap-2 border-b border-parchment-border/70 dark:border-lunar-border/70 pb-3">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.22em] text-gold-deep dark:text-gold-light font-bold">
+                        Declaración Única de Origen
+                    </span>
+                    <h2 class="font-serif text-xl sm:text-2xl font-bold text-parchment-ink dark:text-lunar-ink">
+                        Antecedente Histórico: El Origen Lunar
+                    </h2>
+                </div>
+                <span class="text-xs px-3 py-1 rounded-full bg-gold/15 text-gold-deep dark:text-gold-light font-semibold border border-gold/30">
+                    Etapa Inicial • Dos Salidas y Mucha Química
+                </span>
+            </div>
+
+            <div id="originNarrative" class="font-notarial text-lg sm:text-xl leading-relaxed space-y-3 text-parchment-ink/95 dark:text-lunar-ink/95">
+                <p>
+                    Queda asentado en actas que todo comenzó desde la primera conversación, cuando entre ambos surgió una química inmediata e innegable. Al preguntarle <strong class="font-semibold">EL OBLIGADO</strong> de dónde era ella, <strong class="font-semibold">Nancy Morales Vega</strong> reveló con encanto que venía de la Luna; ante tal confesión, él respondió sin dudar que la Luna es PRECIOSA, descubriendo en ese preciso instante que ese es su halago favorito en todo el universo.
+                </p>
+                <p>
+                    Acto seguido, compartiendo ambos la pasión rojiblanca por las Chivas, él cambió magistralmente la jugada diciéndole: <span class="italic font-semibold">“Imagínate chivahermana PRECIOSA”</span>, a lo que ella pronunció la frase histórica que dio nacimiento jurídico y romántico al presente documento: <span class="italic font-bold text-gold-deep dark:text-gold-light">“¿Dónde firmo?”</span>. Desde aquel momento —y aun llevando apenas dos salidas sin título formal de noviazgo, pero con toda la intención de hacerlo increíble— entra en vigor este Contrato Oficial de obligaciones para <strong class="font-semibold">Sergio Antonio Urieta Caro</strong>, plenamente modificable por PRECIOSA cuando ella lo desee.
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. LAS 9 CLÁUSULAS OFICIALES -->
+        <section class="space-y-5">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.24em] text-gold-deep dark:text-gold-light font-bold">
+                        Cuerpo Normativo Vinculante
+                    </span>
+                    <h2 id="clausesSectionHeading" class="font-serif text-2xl sm:text-3xl font-bold text-parchment-ink dark:text-lunar-ink">
+                        Cláusulas Oficiales Estipuladas
+                    </h2>
+                    <p id="clausesSubtitle" class="text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted mt-0.5">
+                        PRECIOSA posee facultad absoluta para editar, reemplazar o agregar cualquier cláusula en el momento que desee.
+                    </p>
+                </div>
+
+                <button id="btnAddClause" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-gold-deep via-gold to-gold-deep text-white shadow-md hover:brightness-110 transition shrink-0">
+                    <span>＋</span>
+                    <span>Agregar Nueva Cláusula</span>
+                </button>
+            </div>
+
+            <!-- Contenedor dinámico de cláusulas -->
+            <div id="clausesContainer" class="space-y-4"></div>
+        </section>
+
+        <!-- 5. FRASE ESPECIAL 2: TARJETA INSPIRACIONAL (FUERA DE LAS CLÁUSULAS) -->
+        <section aria-label="Recordatorio Luminoso" class="rounded-2xl bg-gradient-to-br from-amber-50 via-parchment-card to-amber-100/60 dark:from-lunar-soft dark:via-lunar-card dark:to-amber-950/30 border border-gold/50 p-6 sm:p-8 text-center shadow-md">
+            <span class="inline-block text-2xl mb-1.5">☀️✨</span>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-parchment-ink dark:text-lunar-ink tracking-tight">
+                “Sonreír puede cambiar tu día”
+            </p>
+            <p id="smileSubnote" class="text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted mt-2">
+                Recordatorio permanente dedicado con cariño para iluminar cada mañana y cada jornada de PRECIOSA.
+            </p>
+        </section>
+
+        <!-- 6. CUPONERA DE VALES EJECUTABLES DE PRECIOSA -->
+        <section class="rounded-2xl bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border p-5 sm:p-8 shadow-lg space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-parchment-border/70 dark:border-lunar-border/70 pb-4">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.24em] text-gold-deep dark:text-gold-light font-bold">
+                        Beneficios Exigibles de Ejecución Inmediata
+                    </span>
+                    <h2 id="couponsHeading" class="font-serif text-2xl sm:text-3xl font-bold text-parchment-ink dark:text-lunar-ink mt-0.5">
+                        Cuponera de Vales Ejecutables de PRECIOSA
+                    </h2>
+                    <p class="text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted mt-1">
+                        Cada canje queda contabilizado permanentemente y envía notificación directa por WhatsApp a EL OBLIGADO.
+                    </p>
+                </div>
+
+                <button id="btnOpenCouponModal" type="button" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border-2 border-gold text-gold-deep dark:text-gold-light hover:bg-gold/15 transition shrink-0">
+                    <span>＋</span>
+                    <span>Crear Nuevo Cupón</span>
+                </button>
+            </div>
+
+            <!-- Grid de cupones -->
+            <div id="couponsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+
+        <!-- 7. LIBRO OFICIAL DE MULTAS E INCUMPLIMIENTOS -->
+        <section class="rounded-2xl bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border p-5 sm:p-8 shadow-lg space-y-6">
+            <div class="border-b border-parchment-border/70 dark:border-lunar-border/70 pb-4">
+                <span class="text-[11px] uppercase tracking-[0.24em] text-rose-700 dark:text-rose-400 font-bold">
+                    Tribunal Especial de Vigilancia Contractual
+                </span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-parchment-ink dark:text-lunar-ink mt-0.5">
+                    Libro Oficial de Multas e Incumplimientos
+                </h2>
+                <p id="finesSubtitle" class="text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted mt-1">
+                    Si Sergio Antonio Urieta Caro incumple cualquiera de las cláusulas estipuladas, PRECIOSA puede levantar aquí el acta de sanción, quedando archivada permanentemente en el historial oficial.
+                </p>
+            </div>
+
+            <!-- Formulario para levantar multa -->
+            <form id="fineForm" class="rounded-xl bg-parchment-soft/80 dark:bg-lunar-soft/70 border border-parchment-border dark:border-lunar-border p-4 sm:p-5 space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="fineReasonInput" class="block text-xs font-semibold uppercase tracking-wider mb-1.5 text-parchment-ink dark:text-lunar-ink">
+                            Motivo o Cláusula Incumplida *
+                        </label>
+                        <input id="fineReasonInput" type="text" required placeholder="Ej. Olvidó decirme PRECIOSA o mencionó tema sensible..." class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border focus:outline-none focus:border-gold">
+                    </div>
+                    <div>
+                        <label for="finePenaltyInput" class="block text-xs font-semibold uppercase tracking-wider mb-1.5 text-parchment-ink dark:text-lunar-ink">
+                            Sanción / Pago Requerido *
+                        </label>
+                        <input id="finePenaltyInput" type="text" required placeholder="Ej. Unas calcetas extra suaves, nieve o salida al cine" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border focus:outline-none focus:border-gold">
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-end gap-2.5 pt-1">
+                    <button type="submit" data-notify="false" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border border-parchment-border dark:border-lunar-border bg-parchment-card dark:bg-lunar-card hover:border-gold transition">
+                        ⚖️ Registrar Multa en el Libro
+                    </button>
+                    <button type="submit" data-notify="true" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-700 hover:bg-emerald-600 text-white shadow-md transition">
+                        💬 Registrar y Notificar por WhatsApp
+                    </button>
+                </div>
+            </form>
+
+            <!-- Historial almacenado de multas -->
+            <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                    <h3 class="font-serif text-lg font-bold text-parchment-ink dark:text-lunar-ink">
+                        Historial Permanente de Actas y Multas
+                    </h3>
+                    <span id="finesCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-gold/15 text-gold-deep dark:text-gold-light font-semibold">
+                        0 registradas
+                    </span>
+                </div>
+                <div id="finesListContainer" class="space-y-3"></div>
+            </div>
+        </section>
+
+        <!-- 8. FRASE ESPECIAL 3: POSTAL DE ORGULLO ANTES DE LAS FIRMAS (FUERA DE LAS CLÁUSULAS) -->
+        <section aria-label="Postal de Orgullo" class="notarial-double-frame rounded-2xl bg-gradient-to-r from-parchment-card via-parchment-soft to-parchment-card dark:from-lunar-card dark:via-lunar-soft dark:to-lunar-card p-6 sm:p-9 text-center shadow-lg">
+            <div class="text-gold text-xl mb-2">🌟 📜 🌟</div>
+            <blockquote class="font-serif text-xl sm:text-2xl md:text-3xl font-semibold text-parchment-ink dark:text-lunar-ink max-w-2xl mx-auto leading-snug">
+                “Siéntete orgullosa de lo que sabes y aquello que aún no, es momento de aprenderlo”
+            </blockquote>
+            <p id="prideSubnote" class="text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted mt-3">
+                Con admiración absoluta y apoyo incondicional en cada paso para PRECIOSA.
+            </p>
+        </section>
+
+        <!-- 9. FIRMAS DIGITALES OFICIALES -->
+        <section class="notarial-double-frame rounded-2xl bg-parchment-card dark:bg-lunar-card p-5 sm:p-9 shadow-xl space-y-6">
+            <div class="text-center space-y-1.5">
+                <span class="text-[11px] uppercase tracking-[0.26em] text-gold-deep dark:text-gold-light font-bold">
+                    Ratificación Solemne de Conformidad
+                </span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-parchment-ink dark:text-lunar-ink">
+                    Firmas Digitales Oficiales
+                </h2>
+                <p class="text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted max-w-xl mx-auto">
+                    Leído el presente instrumento en Culiacán, Sinaloa, las partes estampan su rúbrica digital quedando sincronizada permanentemente en el expediente <strong class="font-mono">CLN-LUNA-001</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Recuadro de firma de PRECIOSA -->
+                <div class="rounded-xl bg-parchment-soft/70 dark:bg-lunar-soft/70 border border-gold/50 p-4 flex flex-col justify-between space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p id="sigLabelPreciosa" class="text-xs uppercase tracking-wider font-bold text-gold-deep dark:text-gold-light">
+                                Firma de PRECIOSA
+                            </p>
+                            <p class="font-serif text-lg font-bold text-parchment-ink dark:text-lunar-ink">
+                                Nancy Morales Vega
+                            </p>
+                        </div>
+                        <span id="sigStatusPreciosa" class="text-[11px] px-2.5 py-0.5 rounded-full bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border text-parchment-muted dark:text-lunar-muted">
+                            Pendiente de firma
+                        </span>
+                    </div>
+
+                    <div class="rounded-xl bg-white dark:bg-slate-900/90 border border-dashed border-gold/70 overflow-hidden relative">
+                        <canvas id="canvasPreciosa" class="signature-canvas"></canvas>
+                        <div class="pointer-events-none absolute bottom-2 left-4 right-4 border-b border-gold/40 text-[10px] text-center text-slate-400 pb-0.5">
+                            Rúbrica autorizada — "¿Dónde firmo?"
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 pt-1">
+                        <button id="btnClearSigPreciosa" type="button" class="px-3 py-2 rounded-xl text-xs font-semibold border border-parchment-border dark:border-lunar-border hover:border-rose-500 hover:text-rose-600 transition">
+                            Limpiar
+                        </button>
+                        <button id="btnSaveSigPreciosa" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-gold-deep via-gold to-gold-deep text-white shadow hover:brightness-110 transition">
+                            ✒️ Guardar Firma
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recuadro de firma de EL OBLIGADO -->
+                <div class="rounded-xl bg-parchment-soft/70 dark:bg-lunar-soft/70 border border-gold/50 p-4 flex flex-col justify-between space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-xs uppercase tracking-wider font-bold text-gold-deep dark:text-gold-light">
+                                Firma de EL OBLIGADO
+                            </p>
+                            <p class="font-serif text-lg font-bold text-parchment-ink dark:text-lunar-ink">
+                                Sergio Antonio Urieta Caro
+                            </p>
+                        </div>
+                        <span id="sigStatusObligado" class="text-[11px] px-2.5 py-0.5 rounded-full bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border text-parchment-muted dark:text-lunar-muted">
+                            Pendiente de firma
+                        </span>
+                    </div>
+
+                    <div class="rounded-xl bg-white dark:bg-slate-900/90 border border-dashed border-gold/70 overflow-hidden relative">
+                        <canvas id="canvasObligado" class="signature-canvas"></canvas>
+                        <div class="pointer-events-none absolute bottom-2 left-4 right-4 border-b border-gold/40 text-[10px] text-center text-slate-400 pb-0.5">
+                            Rúbrica de cumplimiento incondicional
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 pt-1">
+                        <button id="btnClearSigObligado" type="button" class="px-3 py-2 rounded-xl text-xs font-semibold border border-parchment-border dark:border-lunar-border hover:border-rose-500 hover:text-rose-600 transition">
+                            Limpiar
+                        </button>
+                        <button id="btnSaveSigObligado" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-gold-deep via-gold to-gold-deep text-white shadow hover:brightness-110 transition">
+                            ✒️ Guardar Firma
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PIE DE PÁGINA DISCRETO -->
+        <footer class="pt-4 pb-10 text-center space-y-3 text-xs text-parchment-muted dark:text-lunar-muted">
+            <p class="font-script text-2xl text-gold-deep dark:text-gold-light">
+                De la Luna hasta Culiacán, Sinaloa
+            </p>
+            <p>
+                Expediente Oficial <span class="font-mono font-semibold">CLN-LUNA-001</span> • Nancy Morales Vega &amp; Sergio Antonio Urieta Caro
+            </p>
+            <div>
+                <button id="btnOpenResetModal" type="button" class="underline hover:text-rose-600 dark:hover:text-rose-400 transition text-[11px]">
+                    Restaurar contrato a sus valores originales de fábrica
+                </button>
+            </div>
+        </footer>
+    </main>
+
+    <!-- MODAL: AGREGAR / EDITAR CLÁUSULA -->
+    <div id="clauseModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="w-full max-w-lg rounded-2xl bg-parchment-card dark:bg-lunar-card border-2 border-gold p-5 sm:p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-parchment-border dark:border-lunar-border pb-3">
+                <h3 id="clauseModalTitle" class="font-serif text-xl font-bold text-parchment-ink dark:text-lunar-ink">
+                    Editar Cláusula Oficial
+                </h3>
+                <button id="btnCloseClauseModal" type="button" class="w-8 h-8 rounded-full hover:bg-gold/15 flex items-center justify-center text-lg">
+                    ✕
+                </button>
+            </div>
+
+            <form id="clauseForm" class="space-y-4">
+                <input type="hidden" id="clauseIdInput">
+                <div>
+                    <label for="clauseCategoryInput" class="block text-xs font-semibold uppercase tracking-wider mb-1">
+                        Categoría / Rubro
+                    </label>
+                    <input id="clauseCategoryInput" type="text" required placeholder="Ej. Mandato Supremo, Detalles, Planes..." class="w-full px-3.5 py-2 rounded-xl text-sm bg-parchment-soft dark:bg-lunar-soft border border-parchment-border dark:border-lunar-border focus:outline-none focus:border-gold">
+                </div>
+
+                <div>
+                    <label for="clauseTitleInput" class="block text-xs font-semibold uppercase tracking-wider mb-1">
+                        Título de la Cláusula
+                    </label>
+                    <input id="clauseTitleInput" type="text" required placeholder="Ej. NUEVA CONDICIÓN ESPECIAL" class="w-full px-3.5 py-2 rounded-xl text-sm bg-parchment-soft dark:bg-lunar-soft border border-parchment-border dark:border-lunar-border focus:outline-none focus:border-gold">
+                </div>
+
+                <div>
+                    <label for="clauseBodyInput" class="block text-xs font-semibold uppercase tracking-wider mb-1">
+                        Estipulación Oficial (la palabra "preciosa" se resaltará automáticamente)
+                    </label>
+                    <textarea id="clauseBodyInput" rows="5" required placeholder="Escribe aquí los términos exactos de la cláusula..." class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-parchment-soft dark:bg-lunar-soft border border-parchment-border dark:border-lunar-border focus:outline-none focus:border-gold"></textarea>
+                </div>
+
+                <div class="flex items-center justify-end gap-2.5 pt-2">
+                    <button id="btnCancelClauseModal" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold border border-parchment-border dark:border-lunar-border">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="px-5 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-gold-deep via-gold to-gold-deep text-white shadow-md hover:brightness-110 transition">
+                        Guardar Cláusula
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: CREAR NUEVO CUPÓN -->
+    <div id="couponModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="w-full max-w-md rounded-2xl bg-parchment-card dark:bg-lunar-card border-2 border-gold p-5 sm:p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-parchment-border dark:border-lunar-border pb-3">
+                <h3 class="font-serif text-xl font-bold text-parchment-ink dark:text-lunar-ink">
+                    Crear Nuevo Cupón Ejecutable
+                </h3>
+                <button id="btnCloseCouponModal" type="button" class="w-8 h-8 rounded-full hover:bg-gold/15 flex items-center justify-center text-lg">
+                    ✕
+                </button>
+            </div>
+
+            <form id="couponForm" class="space-y-4">
+                <div>
+                    <label for="couponIconInput" class="block text-xs font-semibold uppercase tracking-wider mb-1">
+                        Ícono / Emoji
+                    </label>
+                    <div class="flex items-center gap-2">
+                        <input id="couponIconInput" type="text" maxlength="4" value="✨" required class="w-20 text-center text-xl px-3 py-2 rounded-xl bg-parchment-soft dark:bg-lunar-soft border border-parchment-border dark:border-lunar-border focus:outline-none focus:border-gold">
+                        <div class="flex flex-wrap gap-1.5 text-lg">
+                            <button type="button" class="emoji-pick px-2 py-1 rounded-lg bg-parchment-soft dark:bg-lunar-soft hover:bg-gold/20" data-emoji="✨">✨</button>
+                            <button type="button" class="emoji-pick px-2 py-1 rounded-lg bg-parchment-soft dark:bg-lunar-soft hover:bg-gold/20" data-emoji="🌹">🌹</button>
+                            <button type="button" class="emoji-pick px-2 py-1 rounded-lg bg-parchment-soft dark:bg-lunar-soft hover:bg-gold/20" data-emoji="🍦">🍦</button>
+                            <button type="button" class="emoji-pick px-2 py-1 rounded-lg bg-parchment-soft dark:bg-lunar-soft hover:bg-gold/20" data-emoji="🎶">🎶</button>
+                            <button type="button" class="emoji-pick px-2 py-1 rounded-lg bg-parchment-soft dark:bg-lunar-soft hover:bg-gold/20" data-emoji="🌙">🌙</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="couponTitleInput" class="block text-xs font-semibold uppercase tracking-wider mb-1">
+                        Título del Vale *
+                    </label>
+                    <input id="couponTitleInput" type="text" required placeholder="Ej. Antojo Sorpresa Nocturno" class="w-full px-3.5 py-2 rounded-xl text-sm bg-parchment-soft dark:bg-lunar-soft border border-parchment-border dark:border-lunar-border focus:outline-none focus:border-gold">
+                </div>
+
+                <div>
+                    <label for="couponDescInput" class="block text-xs font-semibold uppercase tracking-wider mb-1">
+                        Descripción del Beneficio *
+                    </label>
+                    <textarea id="couponDescInput" rows="3" required placeholder="Describe en qué consiste este vale para PRECIOSA..." class="w-full px-3.5 py-2 rounded-xl text-sm bg-parchment-soft dark:bg-lunar-soft border border-parchment-border dark:border-lunar-border focus:outline-none focus:border-gold"></textarea>
+                </div>
+
+                <div class="flex items-center justify-end gap-2.5 pt-2">
+                    <button id="btnCancelCouponModal" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold border border-parchment-border dark:border-lunar-border">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="px-5 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-gold-deep via-gold to-gold-deep text-white shadow-md hover:brightness-110 transition">
+                        Agregar a la Cuponera
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: ESTADO Y REGLAS DE FIREBASE ("contrato-lunar") PARA GITHUB PAGES -->
+    <div id="firebaseModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="w-full max-w-lg rounded-2xl bg-parchment-card dark:bg-lunar-card border-2 border-gold p-5 sm:p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-parchment-border dark:border-lunar-border pb-3">
+                <h3 class="font-serif text-xl font-bold text-parchment-ink dark:text-lunar-ink">
+                    ☁️ Proyecto Conectado: contrato-lunar
+                </h3>
+                <button id="btnCloseFirebaseModal" type="button" class="w-8 h-8 rounded-full hover:bg-gold/15 flex items-center justify-center text-lg">
+                    ✕
+                </button>
+            </div>
+
+            <div class="text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted space-y-2.5 leading-relaxed">
+                <p>
+                    ✅ Tus credenciales oficiales del proyecto <strong class="text-parchment-ink dark:text-lunar-ink font-mono">contrato-lunar</strong> ya están grabadas de fábrica dentro del código para <strong>GitHub Pages</strong>.
+                </p>
+                <p>
+                    Para que guarde y sincronice entre ambos celulares sin restricciones, asegúrate en tu consola de Firebase (<span class="font-mono">Firestore Database → Reglas</span>) de tener publicadas las reglas de lectura/escritura para la colección <span class="font-mono">contratos</span>:
+                </p>
+                <pre class="p-3 rounded-xl bg-parchment-soft dark:bg-lunar-soft border border-parchment-border dark:border-lunar-border font-mono text-[11px] overflow-x-auto text-parchment-ink dark:text-lunar-ink">rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /contratos/{docId} {
+      allow read, write: if true;
+    }
+  }
+}</pre>
+            </div>
+
+            <div class="flex items-center justify-end gap-2 pt-2">
+                <button id="btnCancelFirebaseModal" type="button" class="px-5 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-gold-deep via-gold to-gold-deep text-white shadow">
+                    Entendido
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: CONFIRMAR RESTAURACIÓN DE FÁBRICA -->
+    <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="w-full max-w-md rounded-2xl bg-parchment-card dark:bg-lunar-card border-2 border-rose-500/70 p-5 sm:p-6 shadow-2xl space-y-4">
+            <div class="space-y-2 text-center">
+                <div class="text-3xl">📜</div>
+                <h3 class="font-serif text-xl font-bold text-parchment-ink dark:text-lunar-ink">
+                    ¿Restaurar el contrato a sus valores iniciales?
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted">
+                    Volverán las 9 cláusulas originales de Nancy Morales Vega y Sergio Antonio Urieta Caro, reiniciando contadores de cupones, multas y firmas.
+                </p>
+            </div>
+            <div class="flex items-center justify-center gap-3 pt-2">
+                <button id="btnCancelResetModal" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold border border-parchment-border dark:border-lunar-border">
+                    Cancelar
+                </button>
+                <button id="btnConfirmReset" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-rose-700 hover:bg-rose-600 text-white shadow">
+                    Sí, restaurar contrato
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST DE NOTIFICACIÓN (SIN USAR ALERT NI CONFIRM) -->
+    <div id="toastContainer" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- BLOQUE ÚNICO Y ENCAPSULADO DE JAVASCRIPT -->
+    <script type="module">
+        // Importación modular CDN oficial (compatible directamente con navegador y GitHub Pages sin npm/bundlers)
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, getDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // =========================================================================
+        // CREDENCIALES REALES GRABADAS DE FÁBRICA ("contrato-lunar") PARA GITHUB PAGES
+        // =========================================================================
+        const GITHUB_FIREBASE_CONFIG = {
+            apiKey: "AIzaSyCaTVHT4c7NoZdc7qSr6u9EtLLzJ3uKKyg",
+            authDomain: "contrato-lunar.firebaseapp.com",
+            projectId: "contrato-lunar",
+            storageBucket: "contrato-lunar.firebasestorage.app",
+            messagingSenderId: "51471904509",
+            appId: "1:51471904509:web:4f8e2b73300c65a9019894"
+        };
+
+        const PREVIEW_DOC_ID = "contrato_cln_luna_001_v4";
+        const GITHUB_DOC_ID = "contrato_cln_luna_001";
+        const LOCAL_BACKUP_KEY = "contrato_cln_luna_001_v4_backup";
+        const THEME_STORAGE_KEY = "contrato_cln_luna_theme";
+
+        // Nombres ordinales para las cláusulas
+        const ORDINAL_NAMES = [
+            "PRIMERA", "SEGUNDA", "TERCERA", "CUARTA", "QUINTA",
+            "SEXTA", "SÉPTIMA", "OCTAVA", "NOVENA", "DÉCIMA",
+            "DÉCIMA PRIMERA", "DÉCIMA SEGUNDA", "DÉCIMA TERCERA", "DÉCIMA CUARTA", "DÉCIMA QUINTA",
+            "DÉCIMA SEXTA", "DÉCIMA SÉPTIMA", "DÉCIMA OCTAVA", "DÉCIMA NOVENA", "VIGÉSIMA"
+        ];
+
+        // Estado inicial de fábrica con las 9 cláusulas y los 5 cupones exactos
+        function getInitialContractState() {
+            return {
+                folio: "CLN-LUNA-001",
+                jurisdiction: "Culiacán, Sinaloa",
+                clauses: [
+                    {
+                        id: "c1",
+                        category: "Condición Suprema Irrevocable",
+                        title: "LA CONDICIÓN SUPREMA E IRREVOCABLE",
+                        body: "Constituye obligación permanente, prioritaria e innegociable de EL OBLIGADO decirle PRECIOSA en todo momento, quedando estipulado siempre en mayúsculas, negritas, subrayado y resaltado como su halago favorito en todo el universo.",
+                        updatedAt: null
+                    },
+                    {
+                        id: "c2",
+                        category: "Reconocimiento Médico Supremo",
+                        title: "RECONOCIMIENTO MÉDICO SUPREMO, GUARDIAS Y PRESENTACIONES",
+                        body: "Queda estipulado que para EL OBLIGADO siempre será la mejor doctora del mundo y la más PRECIOSA; si le tocan guardias largas, él estará disponible para darle mucho amor y cariño evitando que caiga en la locura después de jornadas extensas, brindándole siempre su apoyo constante y quedando formalmente obligado a ayudarla a crear sus presentaciones evitando que ella las realice.",
+                        updatedAt: null
+                    },
+                    {
+                        id: "c3",
+                        category: "Pacto Rojiblanco",
+                        title: "PACTO ROJIBLANCO CHIVAHERMANA Y VEDA POST-DERROTA",
+                        body: "En honor a la pasión compartida por las Chivas Rayadas del Guadalajara y a aquel histórico \"chivahermana PRECIOSA\", queda establecida la prohibición estricta para EL OBLIGADO de cometer errores o tocar temas sensibles sobre derrotas de las Chivas cuando la derrota sea muy reciente.",
+                        updatedAt: null
+                    },
+                    {
+                        id: "c4",
+                        category: "Deporte & Lealtad MLB",
+                        title: "LEALTAD BEISBOLERA EN LA MLB",
+                        body: "Por virtud del presente contrato, EL OBLIGADO asume la obligación oficial de ser fan de los Astros de Houston en la MLB y mantener un rechazo deportivo absoluto (odiar deportivamente) a los Dodgers.",
+                        updatedAt: null
+                    },
+                    {
+                        id: "c5",
+                        category: "Música & Complicidad",
+                        title: "BANDA SONORA OFICIAL",
+                        body: "Constituye deber grato e irrenunciable de EL OBLIGADO escuchar con genuina atención, gusto y complicidad las canciones favoritas de PRECIOSA.",
+                        updatedAt: null
+                    },
+                    {
+                        id: "c6",
+                        category: "Mar & Séptimo Arte",
+                        title: "CONTRATO PLAYA Y CINE",
+                        body: "Queda formalmente estipulado el esperado \"Contrato Playa\" —honrando cuánto ama la playa PRECIOSA— así como salidas constantes al cine (uno de sus planes favoritos) con dulcería incluida.",
+                        updatedAt: null
+                    },
+                    {
+                        id: "c7",
+                        category: "Mandato de Voz y Voto",
+                        title: "JURISDICCIÓN DE LAS OPINIONES Y AFIRMACIONES",
+                        body: "Se estipula sin derecho a réplica que si PRECIOSA dice algo en afirmación y no en pregunta (sin pedir opinión), no cuenta la opinión de Sergio Antonio Urieta Caro para oponerse o decir que no, ya que es una afirmación; pero si es al revés, siempre cuenta la opinión de PRECIOSA sin importar si es afirmación o pregunta.",
+                        updatedAt: null
+                    },
+                    {
+                        id: "c8",
+                        category: "Amor & Lugar Seguro",
+                        title: "AMOR, REFUGIO SEGURO Y CLÁUSULA \"PEPE EL GRILLO\"",
+                        body: "EL OBLIGADO se compromete a darle mucho amor, cariño y consentir siempre a PRECIOSA; a cuidarla de los deportes extremos actuando como su \"Pepe el Grillo\" (su conciencia protectora); a motivarla cuando más lo necesite y a ser siempre su refugio y su lugar seguro.",
+                        updatedAt: null
+                    },
+                    {
+                        id: "c9",
+                        category: "Detalles & Comodidad",
+                        title: "ESTRENO OCASIONAL DE CALCETAS EXTRA SUAVES",
+                        body: "EL OBLIGADO asume la obligación de regalarle calcetas nuevas extra suaves de vez en cuando para apoyar y consentir el gusto culposo de PRECIOSA de estrenar calcetas nuevas.",
+                        updatedAt: null
+                    }
+                ],
+                coupons: [
+                    {
+                        id: "v1",
+                        icon: "💖",
+                        title: "Dosis de Amor y Cariño",
+                        desc: "Vale general canjeable en cualquier momento por mimos, abrazos, palabras bonitas y atención total para PRECIOSA.",
+                        uses: 0,
+                        lastUsed: null
+                    },
+                    {
+                        id: "v2",
+                        icon: "💃",
+                        title: "Salida a Bailar",
+                        desc: "Vale para salir a bailar a donde guste ella.",
+                        uses: 0,
+                        lastUsed: null
+                    },
+                    {
+                        id: "v3",
+                        icon: "🧦",
+                        title: "Par de Calcetas Extra Suaves",
+                        desc: "Derecho oficial a estrenar comodidad absoluta con unas calcetas nuevas y extra suaves.",
+                        uses: 0,
+                        lastUsed: null
+                    },
+                    {
+                        id: "v4",
+                        icon: "💻",
+                        title: "Presentación Lista y Rescate Post-Guardia",
+                        desc: "Sergio diseña y arma la presentación pendiente o activa rescate de comida rica, calma y cero estrés tras una jornada extensa para que PRECIOSA descanse.",
+                        uses: 0,
+                        lastUsed: null
+                    },
+                    {
+                        id: "v5",
+                        icon: "🍿",
+                        title: "Ida al Cine + Dulcería",
+                        desc: "Película a elección absoluta de PRECIOSA acompañada de su combo favorito de dulcería.",
+                        uses: 0,
+                        lastUsed: null
+                    }
+                ],
+                fines: [],
+                signatures: {
+                    preciosa: null,
+                    preciosaDate: null,
+                    obligado: null,
+                    obligadoDate: null
+                },
+                lastModified: new Date().toISOString()
+            };
+        }
+
+        // Variables de estado y conexión
+        let contractState = loadLocalBackup() || getInitialContractState();
+        let db = null;
+        let auth = null;
+        let contractDocRef = null;
+        let isCloudConnected = false;
+        let isEnvPreviewMode = false;
+        let unsubscribeSnapshot = null;
+
+        // =========================================================================
+        // UTILIDADES DE SEGURIDAD Y FORMATEADOR AUTOMÁTICO DE "PRECIOSA"
+        // =========================================================================
+        function escapeHtml(rawText) {
+            const str = String(rawText ?? "");
+            return str
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        // Convierte cualquier aparición de "preciosa" (sin importar mayúsculas/minúsculas)
+        // en MAYÚSCULAS, NEGRITAS, SUBRAYADA FIRME y RESALTADA EN DORADO.
+        function formatPreciosaText(rawText) {
+            const safe = escapeHtml(rawText);
+            return safe.replace(/preciosa/gi, '<strong class="preciosa-highlight"><u>PRECIOSA</u></strong>');
+        }
+
+        // Aplica el formateador también a los textos estáticos del HTML que contienen la palabra PRECIOSA
+        function applyStaticPreciosaHighlights() {
+            const staticIds = [
+                "headerPartiesText",
+                "originNarrative",
+                "clausesSubtitle",
+                "smileSubnote",
+                "couponsHeading",
+                "finesSubtitle",
+                "prideSubnote",
+                "sigLabelPreciosa"
+            ];
+            staticIds.forEach((id) => {
+                const el = document.getElementById(id);
+                if (el) {
+                    el.innerHTML = el.innerHTML.replace(
+                        /\bPRECIOSA\b/g,
+                        '<strong class="preciosa-highlight"><u>PRECIOSA</u></strong>'
+                    );
+                }
+            });
+        }
+
+        function formatShortDate(isoString) {
+            if (!isoString) return "";
+            try {
+                const d = new Date(isoString);
+                return d.toLocaleDateString("es-MX", {
+                    day: "2-digit",
+                    month: "short",
+                    year: "numeric",
+                    hour: "2-digit",
+                    minute: "2-digit"
+                });
+            } catch (e) {
+                return "";
+            }
+        }
+
+        function showToast(message, type = "gold") {
+            const container = document.getElementById("toastContainer");
+            if (!container) return;
+            const toast = document.createElement("div");
+            const colorClasses = type === "error"
+                ? "bg-rose-800 text-white border-rose-500"
+                : "bg-parchment-ink dark:bg-lunar-card text-gold-light border-gold";
+            toast.className = `pointer-events-auto px-4 py-3 rounded-xl border shadow-xl text-xs sm:text-sm font-medium transition-all duration-300 ${colorClasses}`;
+            toast.textContent = message;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = "0";
+                toast.style.transform = "translateY(8px)";
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        function updateSyncIndicator(status, label) {
+            const badge = document.getElementById("syncBadge");
+            const dot = document.getElementById("syncDot");
+            const text = document.getElementById("syncText");
+            if (!badge || !dot || !text) return;
+
+            text.textContent = label;
+            if (status === "cloud") {
+                badge.className = "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 border border-emerald-500/30";
+                dot.className = "w-1.5 h-1.5 rounded-full bg-emerald-500";
+            } else if (status === "local") {
+                badge.className = "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/30";
+                dot.className = "w-1.5 h-1.5 rounded-full bg-amber-500";
+            } else {
+                badge.className = "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-sky-500/15 text-sky-800 dark:text-sky-300 border border-sky-500/30";
+                dot.className = "w-1.5 h-1.5 rounded-full bg-sky-500 animate-pulse";
+            }
+        }
+
+        // =========================================================================
+        // RESPALDO LOCAL Y PERSISTENCIA EN FIREBASE FIRESTORE
+        // =========================================================================
+        function saveLocalBackup(state) {
+            try {
+                localStorage.setItem(LOCAL_BACKUP_KEY, JSON.stringify(state));
+            } catch (err) {
+                console.warn("No se pudo guardar respaldo local:", err);
+            }
+        }
+
+        function loadLocalBackup() {
+            try {
+                const raw = localStorage.getItem(LOCAL_BACKUP_KEY);
+                if (!raw) return null;
+                return JSON.parse(raw);
+            } catch (err) {
+                return null;
+            }
+        }
+
+        async function persistContractState(toastMsg = null) {
+            contractState.lastModified = new Date().toISOString();
+            saveLocalBackup(contractState);
+            renderAll();
+
+            if (isCloudConnected && contractDocRef) {
+                if (isEnvPreviewMode && (!auth || !auth.currentUser)) {
+                    return;
+                }
+                try {
+                    await setDoc(contractDocRef, contractState);
+                    updateSyncIndicator(
+                        "cloud",
+                        isEnvPreviewMode ? "☁️ Sincronizado en vivo" : "☁️ Sincronizado en vivo · contrato-lunar"
+                    );
+                } catch (err) {
+                    console.error("Error guardando en Firestore:", err);
+                    updateSyncIndicator("local", "Guardado local (revisa Reglas Firestore)");
+                }
+            }
+
+            if (toastMsg) {
+                showToast(toastMsg);
+            }
+        }
+
+        // =========================================================================
+        // LÓGICA DUAL INTELIGENTE (VISTA PREVIA vs GITHUB PAGES "contrato-lunar")
+        // =========================================================================
+        async function initCloudSync() {
+            const hasPreviewEnv = (typeof __firebase_config !== "undefined" && Boolean(__firebase_config));
+
+            try {
+                updateSyncIndicator("connecting", "☁️ Sincronizando · contrato-lunar...");
+
+                if (hasPreviewEnv) {
+                    // MODO 1: Entorno de vista previa interactivo
+                    isEnvPreviewMode = true;
+                    const envConfig = JSON.parse(__firebase_config);
+                    const app = initializeApp(envConfig, "preview-lunar-app");
+                    auth = getAuth(app);
+                    db = getFirestore(app);
+
+                    if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+
+                    if (!auth.currentUser) {
+                        throw new Error("Sesión de vista previa no autenticada");
+                    }
+
+                    const appId = (typeof __app_id !== "undefined" && __app_id) ? __app_id : "contrato-lunar";
+                    contractDocRef = doc(db, "artifacts", appId, "public", "data", "contratos", PREVIEW_DOC_ID);
+                } else {
+                    // MODO 2: GitHub Pages en producción usando proyecto real "contrato-lunar"
+                    isEnvPreviewMode = false;
+                    const app = initializeApp(GITHUB_FIREBASE_CONFIG, "github-contrato-lunar");
+                    auth = getAuth(app);
+                    db = getFirestore(app);
+
+                    // Intento silencioso de Auth anónimo (funciona tanto si activaste Anonymous Auth
+                    // como si configuraste reglas abiertas en Firestore sin Auth)
+                    try {
+                        await signInAnonymously(auth);
+                    } catch (authNote) {
+                        console.info("Firestore operará directo con reglas públicas en contrato-lunar:", authNote?.code || authNote);
+                    }
+
+                    contractDocRef = doc(db, "contratos", GITHUB_DOC_ID);
+                }
+
+                // Sembrado inicial si el documento aún no existe en la base de datos
+                const initialSnap = await getDoc(contractDocRef);
+                if (!initialSnap.exists()) {
+                    const seedState = loadLocalBackup() || getInitialContractState();
+                    await setDoc(contractDocRef, seedState);
+                    contractState = seedState;
+                    saveLocalBackup(contractState);
+                } else {
+                    contractState = initialSnap.data();
+                    saveLocalBackup(contractState);
+                }
+
+                isCloudConnected = true;
+                updateSyncIndicator(
+                    "cloud",
+                    isEnvPreviewMode ? "☁️ Sincronizado en vivo" : "☁️ Sincronizado en vivo · contrato-lunar"
+                );
+                renderAll();
+
+                // Suscripción en tiempo real con manejo de errores obligatorio
+                if (unsubscribeSnapshot) unsubscribeSnapshot();
+                unsubscribeSnapshot = onSnapshot(
+                    contractDocRef,
+                    (docSnap) => {
+                        if (docSnap.exists()) {
+                            contractState = docSnap.data();
+                            saveLocalBackup(contractState);
+                            renderAll();
+                            updateSyncIndicator(
+                                "cloud",
+                                isEnvPreviewMode ? "☁️ Sincronizado en vivo" : "☁️ Sincronizado en vivo · contrato-lunar"
+                            );
+                        }
+                    },
+                    (snapshotErr) => {
+                        console.warn("Aviso en listener de Firestore:", snapshotErr);
+                        isCloudConnected = false;
+                        updateSyncIndicator("local", "Modo local · Activa reglas en Firestore");
+                    }
+                );
+            } catch (err) {
+                console.warn("Operando con respaldo local inmediato:", err);
+                isCloudConnected = false;
+                updateSyncIndicator("local", "Modo local · Revisa reglas en Firestore");
+                renderAll();
+            }
+        }
+
+        // =========================================================================
+        // RENDERIZADO COMPLETO DEL DOM
+        // =========================================================================
+        function getOrdinalLabel(index) {
+            return ORDINAL_NAMES[index] || `NÚMERO ${index + 1}`;
+        }
+
+        function renderClauses() {
+            const container = document.getElementById("clausesContainer");
+            const heading = document.getElementById("clausesSectionHeading");
+            if (!container) return;
+
+            const clauses = Array.isArray(contractState.clauses) ? contractState.clauses : [];
+            if (heading) {
+                heading.textContent = `Las ${clauses.length} Cláusulas Oficiales Estipuladas`;
+            }
+
+            container.innerHTML = clauses.map((clause, idx) => {
+                const ordinal = getOrdinalLabel(idx);
+                const updatedBadge = clause.updatedAt
+                    ? `<span class="text-[11px] text-parchment-muted dark:text-lunar-muted italic">Editada: ${escapeHtml(formatShortDate(clause.updatedAt))}</span>`
+                    : "";
+
+                return `
+                    <article class="rounded-2xl bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border hover:border-gold/80 transition p-5 sm:p-6 shadow-sm space-y-3">
+                        <div class="flex flex-wrap items-start justify-between gap-2">
+                            <div class="space-y-1">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold tracking-wider uppercase bg-gold/15 text-gold-deep dark:text-gold-light border border-gold/30">
+                                        Cláusula ${ordinal}
+                                    </span>
+                                    <span class="text-xs font-medium text-parchment-muted dark:text-lunar-muted">
+                                        • ${escapeHtml(clause.category || "Estipulación Oficial")}
+                                    </span>
+                                </div>
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-parchment-ink dark:text-lunar-ink">
+                                    ${formatPreciosaText(clause.title)}
+                                </h3>
+                            </div>
+
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button type="button" data-action="edit-clause" data-id="${escapeHtml(clause.id)}" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-parchment-border dark:border-lunar-border hover:border-gold hover:text-gold-deep dark:hover:text-gold-light transition" title="Modificar o reemplazar cláusula">
+                                    ✏️ Editar
+                                </button>
+                                <button type="button" data-action="delete-clause" data-id="${escapeHtml(clause.id)}" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-parchment-border dark:border-lunar-border hover:border-rose-500 hover:text-rose-600 transition" title="Eliminar cláusula">
+                                    🗑️
+                                </button>
+                            </div>
+                        </div>
+
+                        <p class="font-notarial text-lg sm:text-xl leading-relaxed text-parchment-ink/95 dark:text-lunar-ink/95">
+                            ${formatPreciosaText(clause.body)}
+                        </p>
+
+                        ${updatedBadge ? `<div class="pt-1">${updatedBadge}</div>` : ""}
+                    </article>
+                `;
+            }).join("");
+        }
+
+        function renderCoupons() {
+            const container = document.getElementById("couponsContainer");
+            if (!container) return;
+
+            const coupons = Array.isArray(contractState.coupons) ? contractState.coupons : [];
+
+            container.innerHTML = coupons.map((coupon) => {
+                const uses = Number(coupon.uses || 0);
+                const usesText = uses === 1 ? "Usado 1 vez" : `Usado ${uses} veces`;
+                const lastUsedHtml = coupon.lastUsed
+                    ? `<span class="block text-[11px] text-parchment-muted dark:text-lunar-muted mt-0.5">Último canje: ${escapeHtml(formatShortDate(coupon.lastUsed))}</span>`
+                    : `<span class="block text-[11px] text-parchment-muted dark:text-lunar-muted mt-0.5">Disponible para estreno inmediato</span>`;
+
+                return `
+                    <div class="coupon-ticket rounded-2xl bg-parchment-soft/65 dark:bg-lunar-soft/75 p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="text-2xl sm:text-3xl select-none">${escapeHtml(coupon.icon || "✨")}</span>
+                                    <div>
+                                        <h3 class="font-serif text-lg font-bold text-parchment-ink dark:text-lunar-ink leading-snug">
+                                            ${formatPreciosaText(coupon.title)}
+                                        </h3>
+                                    </div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-gold/20 text-gold-deep dark:text-gold-light border border-gold/40 shrink-0">
+                                    ${usesText}
+                                </span>
+                            </div>
+
+                            <p class="text-xs sm:text-sm leading-relaxed text-parchment-ink/90 dark:text-lunar-ink/90 pt-1">
+                                ${formatPreciosaText(coupon.desc)}
+                            </p>
+                        </div>
+
+                        <div class="pt-2 border-t border-gold/30 flex items-center justify-between gap-2">
+                            <div>
+                                ${lastUsedHtml}
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <button type="button" data-action="delete-coupon" data-id="${escapeHtml(coupon.id)}" class="p-2 rounded-xl text-xs border border-parchment-border dark:border-lunar-border hover:border-rose-500 hover:text-rose-600 transition" title="Eliminar vale">
+                                    🗑️
+                                </button>
+                                <button type="button" data-action="redeem-coupon" data-id="${escapeHtml(coupon.id)}" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-gold-deep via-gold to-gold-deep text-white shadow hover:brightness-110 transition">
+                                    💬 Canjear por WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function renderFines() {
+            const container = document.getElementById("finesListContainer");
+            const badge = document.getElementById("finesCountBadge");
+            if (!container) return;
+
+            const fines = Array.isArray(contractState.fines) ? contractState.fines : [];
+            if (badge) {
+                badge.textContent = fines.length === 1 ? "1 registrada" : `${fines.length} registradas`;
+            }
+
+            if (fines.length === 0) {
+                container.innerHTML = `
+                    <div class="rounded-xl border border-dashed border-parchment-border dark:border-lunar-border p-6 text-center text-xs sm:text-sm text-parchment-muted dark:text-lunar-muted">
+                        ✨ Expediente limpio hasta el momento: Sergio Antonio Urieta Caro no registra multas pendientes.
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = fines.map((fine) => {
+                const isPaid = Boolean(fine.paid);
+                const statusBadge = isPaid
+                    ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">✅ Cumplida / Pagada</span>`
+                    : `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-500/30">⏳ Pendiente de Pago</span>`;
+
+                return `
+                    <div class="rounded-xl bg-parchment-soft/60 dark:bg-lunar-soft/60 border ${isPaid ? "border-emerald-500/40 opacity-85" : "border-rose-500/40"} p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div class="space-y-1">
+                            <div class="flex flex-wrap items-center gap-2">
+                                ${statusBadge}
+                                <span class="text-[11px] text-parchment-muted dark:text-lunar-muted">
+                                    ${escapeHtml(formatShortDate(fine.createdAt))}
+                                </span>
+                            </div>
+                            <p class="text-sm font-semibold text-parchment-ink dark:text-lunar-ink">
+                                Motivo: ${formatPreciosaText(fine.reason)}
+                            </p>
+                            <p class="text-xs sm:text-sm text-gold-deep dark:text-gold-light font-medium">
+                                Sanción exigida: ${formatPreciosaText(fine.penalty)}
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+                            <button type="button" data-action="whatsapp-fine" data-id="${escapeHtml(fine.id)}" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-700 hover:bg-emerald-600 text-white transition" title="Recordar multa por WhatsApp">
+                                💬 WhatsApp
+                            </button>
+                            <button type="button" data-action="toggle-fine" data-id="${escapeHtml(fine.id)}" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-parchment-border dark:border-lunar-border hover:border-gold transition">
+                                ${isPaid ? "Reabrir" : "Marcar Cumplida"}
+                            </button>
+                            <button type="button" data-action="delete-fine" data-id="${escapeHtml(fine.id)}" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-parchment-border dark:border-lunar-border hover:border-rose-500 hover:text-rose-600 transition" title="Eliminar multa">
+                                🗑️
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // =========================================================================
+        // SISTEMA DE FIRMAS DIGITALES EN CANVAS (MOUSE + TOUCH)
+        // =========================================================================
+        const signaturePads = {};
+
+        function setupSignatureCanvas(canvasId, roleKey) {
+            const canvas = document.getElementById(canvasId);
+            if (!canvas) return;
+            const ctx = canvas.getContext("2d");
+            let drawing = false;
+            let hasStrokes = false;
+
+            function resizeCanvas() {
+                const rect = canvas.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                if (rect.width === 0) return;
+                canvas.width = rect.width * dpr;
+                canvas.height = rect.height * dpr;
+                ctx.setTransform(1, 0, 0, 1, 0, 0);
+                ctx.scale(dpr, dpr);
+                ctx.lineCap = "round";
+                ctx.lineJoin = "round";
+                ctx.lineWidth = 2.4;
+                ctx.strokeStyle = document.documentElement.classList.contains("dark") ? "#F6E2A8" : "#162033";
+                drawSavedSignature(roleKey);
+            }
+
+            function getPoint(event) {
+                const rect = canvas.getBoundingClientRect();
+                if (event.touches && event.touches.length > 0) {
+                    return {
+                        x: event.touches[0].clientX - rect.left,
+                        y: event.touches[0].clientY - rect.top
+                    };
+                }
+                return {
+                    x: event.clientX - rect.left,
+                    y: event.clientY - rect.top
+                };
+            }
+
+            function startDraw(event) {
+                event.preventDefault();
+                drawing = true;
+                hasStrokes = true;
+                ctx.strokeStyle = document.documentElement.classList.contains("dark") ? "#F6E2A8" : "#162033";
+                const pt = getPoint(event);
+                ctx.beginPath();
+                ctx.moveTo(pt.x, pt.y);
+            }
+
+            function moveDraw(event) {
+                if (!drawing) return;
+                event.preventDefault();
+                const pt = getPoint(event);
+                ctx.lineTo(pt.x, pt.y);
+                ctx.stroke();
+            }
+
+            function endDraw(event) {
+                if (!drawing) return;
+                event.preventDefault();
+                drawing = false;
+            }
+
+            canvas.addEventListener("mousedown", startDraw);
+            canvas.addEventListener("mousemove", moveDraw);
+            window.addEventListener("mouseup", endDraw);
+
+            canvas.addEventListener("touchstart", startDraw, { passive: false });
+            canvas.addEventListener("touchmove", moveDraw, { passive: false });
+            canvas.addEventListener("touchend", endDraw);
+
+            signaturePads[roleKey] = {
+                canvas,
+                ctx,
+                resizeCanvas,
+                clearLocal() {
+                    const rect = canvas.getBoundingClientRect();
+                    ctx.clearRect(0, 0, rect.width, rect.height);
+                    hasStrokes = false;
+                },
+                toDataURL() {
+                    return canvas.toDataURL("image/png");
+                },
+                hasUserDrawn() {
+                    return hasStrokes;
+                },
+                setHasStrokes(val) {
+                    hasStrokes = val;
+                }
+            };
+
+            resizeCanvas();
+        }
+
+        function drawSavedSignature(roleKey) {
+            const pad = signaturePads[roleKey];
+            if (!pad) return;
+            const rect = pad.canvas.getBoundingClientRect();
+            pad.ctx.clearRect(0, 0, rect.width, rect.height);
+
+            const dataUrl = contractState.signatures ? contractState.signatures[roleKey] : null;
+            if (!dataUrl) {
+                pad.setHasStrokes(false);
+                return;
+            }
+
+            const img = new Image();
+            img.onload = () => {
+                pad.ctx.clearRect(0, 0, rect.width, rect.height);
+                pad.ctx.drawImage(img, 0, 0, rect.width, rect.height);
+                pad.setHasStrokes(true);
+            };
+            img.src = dataUrl;
+        }
+
+        function renderSignaturesStatus() {
+            const sigs = contractState.signatures || {};
+            const statusPreciosa = document.getElementById("sigStatusPreciosa");
+            const statusObligado = document.getElementById("sigStatusObligado");
+
+            if (statusPreciosa) {
+                if (sigs.preciosa) {
+                    statusPreciosa.textContent = `Firmado • ${formatShortDate(sigs.preciosaDate)}`;
+                    statusPreciosa.className = "text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30 font-semibold";
+                } else {
+                    statusPreciosa.textContent = "Pendiente de firma";
+                    statusPreciosa.className = "text-[11px] px-2.5 py-0.5 rounded-full bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border text-parchment-muted dark:text-lunar-muted";
+                }
+            }
+
+            if (statusObligado) {
+                if (sigs.obligado) {
+                    statusObligado.textContent = `Firmado • ${formatShortDate(sigs.obligadoDate)}`;
+                    statusObligado.className = "text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30 font-semibold";
+                } else {
+                    statusObligado.textContent = "Pendiente de firma";
+                    statusObligado.className = "text-[11px] px-2.5 py-0.5 rounded-full bg-parchment-card dark:bg-lunar-card border border-parchment-border dark:border-lunar-border text-parchment-muted dark:text-lunar-muted";
+                }
+            }
+
+            drawSavedSignature("preciosa");
+            drawSavedSignature("obligado");
+        }
+
+        function renderAll() {
+            renderClauses();
+            renderCoupons();
+            renderFines();
+            renderSignaturesStatus();
+        }
+
+        // =========================================================================
+        // ACCIONES DE WHATSAPP Y MODALES
+        // =========================================================================
+        function openWhatsAppMessage(text) {
+            const url = `https://wa.me/?text=${encodeURIComponent(text)}`;
+            window.open(url, "_blank", "noopener,noreferrer");
+        }
+
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        // =========================================================================
+        // TEMA OSCURO / CLARO (MODO NOCHE LUNAR / PERGAMINO)
+        // =========================================================================
+        function applyTheme(isDark) {
+            const root = document.documentElement;
+            const icon = document.getElementById("themeIcon");
+            const label = document.getElementById("themeLabel");
+
+            if (isDark) {
+                root.classList.add("dark");
+                if (icon) icon.textContent = "📜";
+                if (label) label.textContent = "Modo Pergamino";
+            } else {
+                root.classList.remove("dark");
+                if (icon) icon.textContent = "🌙";
+                if (label) label.textContent = "Modo Noche Lunar";
+            }
+
+            // Redibujar firmas para mantener contraste óptimo
+            if (signaturePads.preciosa) signaturePads.preciosa.resizeCanvas();
+            if (signaturePads.obligado) signaturePads.obligado.resizeCanvas();
+        }
+
+        function initTheme() {
+            const saved = localStorage.getItem(THEME_STORAGE_KEY);
+            applyTheme(saved === "dark");
+        }
+
+        // =========================================================================
+        // INICIALIZACIÓN DE EVENTOS DE INTERFAZ
+        // =========================================================================
+        function bindEvents() {
+            // Botón cambiar tema
+            document.getElementById("btnThemeToggle")?.addEventListener("click", () => {
+                const isNowDark = !document.documentElement.classList.contains("dark");
+                localStorage.setItem(THEME_STORAGE_KEY, isNowDark ? "dark" : "light");
+                applyTheme(isNowDark);
+            });
+
+            // Compartir contrato general por WhatsApp
+            document.getElementById("btnShareWhatsAppTop")?.addEventListener("click", () => {
+                const pageUrl = window.location.href;
+                const msg = `🌙📜 *Contrato Romántico Oficial (Folio CLN-LUNA-001)*\nJurisdicción: Culiacán, Sinaloa.\n\nRevisa nuestro contrato actualizado entre *PRECIOSA* (Nancy Morales Vega) y *EL OBLIGADO* (Sergio Antonio Urieta Caro):\n${pageUrl}`;
+                openWhatsAppMessage(msg);
+            });
+
+            // Modal Agregar Cláusula
+            document.getElementById("btnAddClause")?.addEventListener("click", () => {
+                document.getElementById("clauseModalTitle").textContent = "Agregar Nueva Cláusula Oficial";
+                document.getElementById("clauseIdInput").value = "";
+                document.getElementById("clauseCategoryInput").value = "Estipulación Especial";
+                document.getElementById("clauseTitleInput").value = "";
+                document.getElementById("clauseBodyInput").value = "";
+                openModal("clauseModal");
+            });
+
+            document.getElementById("btnCloseClauseModal")?.addEventListener("click", () => closeModal("clauseModal"));
+            document.getElementById("btnCancelClauseModal")?.addEventListener("click", () => closeModal("clauseModal"));
+
+            // Guardar Cláusula (Nueva o Editada)
+            document.getElementById("clauseForm")?.addEventListener("submit", async (e) => {
+                e.preventDefault();
+                const id = document.getElementById("clauseIdInput").value.trim();
+                const category = document.getElementById("clauseCategoryInput").value.trim();
+                const title = document.getElementById("clauseTitleInput").value.trim();
+                const body = document.getElementById("clauseBodyInput").value.trim();
+                if (!title || !body) return;
+
+                if (!Array.isArray(contractState.clauses)) contractState.clauses = [];
+
+                if (id) {
+                    const idx = contractState.clauses.findIndex((c) => c.id === id);
+                    if (idx !== -1) {
+                        contractState.clauses[idx] = {
+                            ...contractState.clauses[idx],
+                            category,
+                            title,
+                            body,
+                            updatedAt: new Date().toISOString()
+                        };
+                    }
+                    closeModal("clauseModal");
+                    await persistContractState("✨ Cláusula actualizada en el contrato oficial.");
+                } else {
+                    contractState.clauses.push({
+                        id: "c_" + Date.now(),
+                        category,
+                        title,
+                        body,
+                        updatedAt: new Date().toISOString()
+                    });
+                    closeModal("clauseModal");
+                    await persistContractState("📜 Nueva cláusula agregada exitosamente.");
+                }
+            });
+
+            // Delegación de eventos en Cláusulas (Editar / Eliminar)
+            document.getElementById("clausesContainer")?.addEventListener("click", async (e) => {
+                const btn = e.target.closest("button[data-action]");
+                if (!btn) return;
+                const action = btn.getAttribute("data-action");
+                const id = btn.getAttribute("data-id");
+
+                if (action === "edit-clause") {
+                    const clause = (contractState.clauses || []).find((c) => c.id === id);
+                    if (!clause) return;
+                    document.getElementById("clauseModalTitle").textContent = "Modificar Cláusula Oficial";
+                    document.getElementById("clauseIdInput").value = clause.id;
+                    document.getElementById("clauseCategoryInput").value = clause.category || "";
+                    document.getElementById("clauseTitleInput").value = clause.title || "";
+                    document.getElementById("clauseBodyInput").value = clause.body || "";
+                    openModal("clauseModal");
+                } else if (action === "delete-clause") {
+                    contractState.clauses = (contractState.clauses || []).filter((c) => c.id !== id);
+                    await persistContractState("🗑️ Cláusula eliminada del expediente.");
+                }
+            });
+
+            // Modal Nuevo Cupón
+            document.getElementById("btnOpenCouponModal")?.addEventListener("click", () => {
+                document.getElementById("couponIconInput").value = "✨";
+                document.getElementById("couponTitleInput").value = "";
+                document.getElementById("couponDescInput").value = "";
+                openModal("couponModal");
+            });
+            document.getElementById("btnCloseCouponModal")?.addEventListener("click", () => closeModal("couponModal"));
+            document.getElementById("btnCancelCouponModal")?.addEventListener("click", () => closeModal("couponModal"));
+
+            document.querySelectorAll(".emoji-pick").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    document.getElementById("couponIconInput").value = btn.getAttribute("data-emoji") || "✨";
+                });
+            });
+
+            document.getElementById("couponForm")?.addEventListener("submit", async (e) => {
+                e.preventDefault();
+                const icon = document.getElementById("couponIconInput").value.trim() || "✨";
+                const title = document.getElementById("couponTitleInput").value.trim();
+                const desc = document.getElementById("couponDescInput").value.trim();
+                if (!title || !desc) return;
+
+                if (!Array.isArray(contractState.coupons)) contractState.coupons = [];
+                contractState.coupons.push({
+                    id: "v_" + Date.now(),
+                    icon,
+                    title,
+                    desc,
+                    uses: 0,
+                    lastUsed: null
+                });
+
+                closeModal("couponModal");
+                await persistContractState("🎟️ Nuevo cupón agregado a la cuponera de PRECIOSA.");
+            });
+
+            // Delegación en Cuponera (Canjear / Eliminar)
+            document.getElementById("couponsContainer")?.addEventListener("click", async (e) => {
+                const btn = e.target.closest("button[data-action]");
+                if (!btn) return;
+                const action = btn.getAttribute("data-action");
+                const id = btn.getAttribute("data-id");
+
+                if (action === "redeem-coupon") {
+                    const coupon = (contractState.coupons || []).find((c) => c.id === id);
+                    if (!coupon) return;
+                    coupon.uses = Number(coupon.uses || 0) + 1;
+                    coupon.lastUsed = new Date().toISOString();
+                    await persistContractState(`🎉 Vale "${coupon.title}" contabilizado (Usado ${coupon.uses} veces).`);
+
+                    const pageUrl = window.location.href;
+                    const msg = `${coupon.icon} *¡VALE EJECUTADO POR PRECIOSA!* 🌙\n\nAcabo de canjear oficialmente el cupón:\n*${coupon.title}*\n_"${coupon.desc}"_\n\n📊 Conteo oficial en el Folio CLN-LUNA-001: *Usado ${coupon.uses} ${coupon.uses === 1 ? "vez" : "veces"}*.\n🔗 Expediente: ${pageUrl}`;
+                    openWhatsAppMessage(msg);
+                } else if (action === "delete-coupon") {
+                    contractState.coupons = (contractState.coupons || []).filter((c) => c.id !== id);
+                    await persistContractState("🗑️ Cupón eliminado de la cuponera.");
+                }
+            });
+
+            // Formulario Libro Oficial de Multas
+            document.getElementById("fineForm")?.addEventListener("submit", async (e) => {
+                e.preventDefault();
+                const submitter = e.submitter;
+                const shouldNotify = submitter && submitter.getAttribute("data-notify") === "true";
+
+                const reasonEl = document.getElementById("fineReasonInput");
+                const penaltyEl = document.getElementById("finePenaltyInput");
+                const reason = reasonEl.value.trim();
+                const penalty = penaltyEl.value.trim();
+                if (!reason || !penalty) return;
+
+                const newFine = {
+                    id: "f_" + Date.now(),
+                    reason,
+                    penalty,
+                    paid: false,
+                    createdAt: new Date().toISOString()
+                };
+
+                if (!Array.isArray(contractState.fines)) contractState.fines = [];
+                contractState.fines.unshift(newFine);
+
+                reasonEl.value = "";
+                penaltyEl.value = "";
+
+                await persistContractState("⚖️ Multa archivada permanentemente en el Libro Oficial.");
+
+                if (shouldNotify) {
+                    const pageUrl = window.location.href;
+                    const msg = `⚖️🚨 *ACTA DE MULTA OFICIAL — FOLIO CLN-LUNA-001*\nJurisdicción: Culiacán, Sinaloa.\n\n*PRECIOSA* ha registrado un incumplimiento contra *EL OBLIGADO*:\n• *Motivo:* ${newFine.reason}\n• *Sanción a pagar:* ${newFine.penalty}\n\n🔗 Ver Libro Oficial de Multas: ${pageUrl}`;
+                    openWhatsAppMessage(msg);
+                }
+            });
+
+            // Delegación en lista de Multas
+            document.getElementById("finesListContainer")?.addEventListener("click", async (e) => {
+                const btn = e.target.closest("button[data-action]");
+                if (!btn) return;
+                const action = btn.getAttribute("data-action");
+                const id = btn.getAttribute("data-id");
+                const fine = (contractState.fines || []).find((f) => f.id === id);
+
+                if (action === "toggle-fine" && fine) {
+                    fine.paid = !fine.paid;
+                    await persistContractState(fine.paid ? "✅ Multa marcada como cumplida." : "⏳ Multa reabierta como pendiente.");
+                } else if (action === "delete-fine") {
+                    contractState.fines = (contractState.fines || []).filter((f) => f.id !== id);
+                    await persistContractState("🗑️ Acta de multa eliminada.");
+                } else if (action === "whatsapp-fine" && fine) {
+                    const pageUrl = window.location.href;
+                    const msg = `⚖️📜 *RECORDATORIO DE MULTA — FOLIO CLN-LUNA-001*\n\n• *Motivo:* ${fine.reason}\n• *Sanción requerida por PRECIOSA:* ${fine.penalty}\n• *Estado:* ${fine.paid ? "Cumplida ✅" : "Pendiente de pago ⏳"}\n\n🔗 ${pageUrl}`;
+                    openWhatsAppMessage(msg);
+                }
+            });
+
+            // Botones de Firmas Digitales
+            document.getElementById("btnSaveSigPreciosa")?.addEventListener("click", async () => {
+                const pad = signaturePads.preciosa;
+                if (!pad || !pad.hasUserDrawn()) {
+                    showToast("Dibuja primero la firma en el recuadro de PRECIOSA.", "error");
+                    return;
+                }
+                if (!contractState.signatures) contractState.signatures = {};
+                contractState.signatures.preciosa = pad.toDataURL();
+                contractState.signatures.preciosaDate = new Date().toISOString();
+                await persistContractState("✒️ Firma oficial de PRECIOSA guardada y sincronizada.");
+            });
+
+            document.getElementById("btnClearSigPreciosa")?.addEventListener("click", async () => {
+                signaturePads.preciosa?.clearLocal();
+                if (contractState.signatures) {
+                    contractState.signatures.preciosa = null;
+                    contractState.signatures.preciosaDate = null;
+                }
+                await persistContractState("Firma limpiada.");
+            });
+
+            document.getElementById("btnSaveSigObligado")?.addEventListener("click", async () => {
+                const pad = signaturePads.obligado;
+                if (!pad || !pad.hasUserDrawn()) {
+                    showToast("Dibuja primero la firma en el recuadro de EL OBLIGADO.", "error");
+                    return;
+                }
+                if (!contractState.signatures) contractState.signatures = {};
+                contractState.signatures.obligado = pad.toDataURL();
+                contractState.signatures.obligadoDate = new Date().toISOString();
+                await persistContractState("✒️ Firma oficial de EL OBLIGADO guardada y sincronizada.");
+            });
+
+            document.getElementById("btnClearSigObligado")?.addEventListener("click", async () => {
+                signaturePads.obligado?.clearLocal();
+                if (contractState.signatures) {
+                    contractState.signatures.obligado = null;
+                    contractState.signatures.obligadoDate = null;
+                }
+                await persistContractState("Firma limpiada.");
+            });
+
+            // Modal informativo de Firebase "contrato-lunar"
+            document.getElementById("btnFirebaseSetup")?.addEventListener("click", () => {
+                openModal("firebaseModal");
+            });
+            document.getElementById("btnCloseFirebaseModal")?.addEventListener("click", () => closeModal("firebaseModal"));
+            document.getElementById("btnCancelFirebaseModal")?.addEventListener("click", () => closeModal("firebaseModal"));
+
+            // Modal Restaurar Contrato de Fábrica
+            document.getElementById("btnOpenResetModal")?.addEventListener("click", () => openModal("resetModal"));
+            document.getElementById("btnCancelResetModal")?.addEventListener("click", () => closeModal("resetModal"));
+            document.getElementById("btnConfirmReset")?.addEventListener("click", async () => {
+                contractState = getInitialContractState();
+                signaturePads.preciosa?.clearLocal();
+                signaturePads.obligado?.clearLocal();
+                closeModal("resetModal");
+                await persistContractState("📜 Contrato restaurado a sus valores iniciales de fábrica.");
+            });
+
+            // Redimensionar lienzos de firma al rotar pantalla
+            window.addEventListener("resize", () => {
+                signaturePads.preciosa?.resizeCanvas();
+                signaturePads.obligado?.resizeCanvas();
+            });
+        }
+
+        // Arranque limpio al cargar el DOM
+        window.addEventListener("DOMContentLoaded", async () => {
+            applyStaticPreciosaHighlights();
+            initTheme();
+            setupSignatureCanvas("canvasPreciosa", "preciosa");
+            setupSignatureCanvas("canvasObligado", "obligado");
+            bindEvents();
+            renderAll();
+            await initCloudSync();
+        });
+    </script>
+</body>
+</html>
